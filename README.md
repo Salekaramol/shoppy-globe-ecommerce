@@ -105,7 +105,7 @@ This project allows users to browse products, filter and search, add them to a c
 ### Setup Instructions
 ```bash
 1. Clone or download this repository 
-    ().
+    (https://github.com/Salekaramol/shoppy-globe-ecommerce.git).
 2. Run command in vscode terminal `npm i` for installing packages.
 3. Open vscode terminal and run `npm run dev`.
 4. The app will now be running at `http://localhost:5173/`.
